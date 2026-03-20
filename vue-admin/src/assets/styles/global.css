@@ -1,0 +1,109 @@
+/* 全局样式变量 */
+:root {
+    --primary-color: #409EFF;
+    --success-color: #67C23A;
+    --warning-color: #E6A23C;
+    --danger-color: #F56C6C;
+    --info-color: #909399;
+
+    --text-primary: #303133;
+    --text-regular: #606266;
+    --text-secondary: #909399;
+    --text-placeholder: #C0C4CC;
+
+    --border-color: #DCDFE6;
+    --border-light: #E4E7ED;
+    --border-lighter: #EBEEF5;
+
+    --background-color: #F5F7FA;
+
+    --sidebar-width: 220px;
+    --header-height: 60px;
+}
+
+/* 基础样式重置 */
+html,
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "微软雅黑", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-size: 14px;
+    color: var(--text-regular);
+    height: 100%;
+}
+
+#app {
+    height: 100%;
+}
+
+/* 容器布局 */
+.container {
+    padding: 20px;
+}
+
+/* 页面标题 */
+.page-title {
+    font-size: 20px;
+    color: var(--text-primary);
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* 卡片布局 */
+.card-container {
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* 表单布局 */
+.form-section {
+    margin-bottom: 20px;
+}
+
+/* 按钮组布局 */
+.button-group {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+/* 操作栏布局 */
+.action-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* 分页器布局 */
+.pagination-container {
+    text-align: right;
+    margin-top: 20px;
+}
+
+/* 表格内容居中 */
+.el-table th {
+    text-align: center;
+}
+
+/* 响应式调整 */
+@media screen and (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .action-bar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
